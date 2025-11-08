@@ -1,0 +1,34 @@
+# Source files (if you had TypeScript)
+src/
+tsconfig.json
+
+# Documentation (keep README.md)
+DOCKER_DEPLOYMENT_GUIDE.md
+INSTALL.md
+QUICKSTART.md
+
+# Development files
+.git/
+.gitignore
+.eslintrc.js
+.prettierrc
+
+# Testing
+test/
+tests/
+*.test.js
+*.spec.js
+coverage/
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+
+# IDE
+.vscode/
+.idea/
+
+# Misc
+*.log
+.DS_Store
